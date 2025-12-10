@@ -31,7 +31,9 @@ public partial class AppDbContext : DbContext
             entity.ToTable("Bad");
 
             entity.Property(e => e.Id).HasColumnName("id");
-            entity.Property(e => e.Foo).HasColumnName("foo");
+            entity.Property(e => e.Foo)
+                .HasDefaultValue(0)
+                .HasColumnName("foo");
         });
 
         modelBuilder.Entity<Good>(entity =>

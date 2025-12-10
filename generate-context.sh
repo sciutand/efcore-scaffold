@@ -3,4 +3,4 @@
 --project Postgres \
 -f \
 --namespace Postgres.Data \
--o ./Postgres/Data
+-o ./Data
